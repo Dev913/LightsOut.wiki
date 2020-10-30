@@ -1,0 +1,1 @@
+[USAGE](https://github.com/Dev913/LightsOut/wiki/Usage)
